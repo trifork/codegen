@@ -16,7 +16,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <!-- DEPENDENCIES -->
-        <jackson.version>2.19.4</jackson.version>
+        <jackson.version>2.22.0</jackson.version>
         <junit.version>5.14.1</junit.version>
         <assertj.version>3.27.6</assertj.version>
 
